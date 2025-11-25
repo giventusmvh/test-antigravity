@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful Hello World page built with TypeScript">
+    <title>Hello World - TypeScript</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content">
+            <h1 id="greeting" class="greeting">Hello World</h1>
+            <p id="subtitle" class="subtitle">Built with TypeScript & Modern Web Technologies</p>
+            <div class="button-group">
+                <button id="changeColorBtn" class="btn btn-primary">Change Color</button>
+                <button id="animateBtn" class="btn btn-secondary">Animate</button>
+            </div>
+            <div id="info" class="info-card">
+                <p>Click count: <span id="clickCount">0</span></p>
+                <p>Current time: <span id="currentTime"></span></p>
+            </div>
+
+            <!-- Tic Tac Toe Game -->
+            <div class="game-section">
+                <h2 class="game-title">Tic Tac Toe</h2>
+                <div id="gameStatus" class="game-status">Player X's Turn</div>
+                <div id="gameBoard" class="game-board">
+                    <div class="cell" data-index="0"></div>
+                    <div class="cell" data-index="1"></div>
+                    <div class="cell" data-index="2"></div>
+                    <div class="cell" data-index="3"></div>
+                    <div class="cell" data-index="4"></div>
+                    <div class="cell" data-index="5"></div>
+                    <div class="cell" data-index="6"></div>
+                    <div class="cell" data-index="7"></div>
+                    <div class="cell" data-index="8"></div>
+                </div>
+                <div class="game-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Player X</span>
+                        <span id="scoreX" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Draws</span>
+                        <span id="scoreDraw" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Player O</span>
+                        <span id="scoreO" class="stat-value">0</span>
+                    </div>
+                </div>
+                <button id="resetBtn" class="btn btn-reset">Reset Game</button>
+            </div>
+        </div>
+        <div class="background-animation">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

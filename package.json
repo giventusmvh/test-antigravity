@@ -1,0 +1,21 @@
+{
+    "name": "hello-world-typescript",
+    "version": "1.0.0",
+    "description": "A beautiful Hello World page built with TypeScript",
+    "main": "app.js",
+    "scripts": {
+        "build": "tsc",
+        "watch": "tsc --watch",
+        "serve": "python3 -m http.server 8000"
+    },
+    "keywords": [
+        "typescript",
+        "hello-world",
+        "web"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^5.3.3"
+    }
+}
